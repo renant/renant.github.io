@@ -34,6 +34,10 @@
         font-size: 18px;
         margin: 28px 0 10px;
       }
+      h3 {
+        font-size: 16px;
+        margin: 20px 0 8px;
+      }
       p,
       li {
         font-size: 15px;
@@ -53,6 +57,11 @@
         font-size: 13px;
         opacity: 0.85;
       }
+      .lang-divider {
+        margin: 48px 0 32px;
+        border: 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+      }
       @media (prefers-color-scheme: light) {
         body {
           background: #ffffff;
@@ -65,6 +74,9 @@
         a {
           color: #0b7a72;
         }
+        .lang-divider {
+          border-top-color: #e6ebee;
+        }
       }
     </style>
   </head>
@@ -72,121 +84,483 @@
   <body>
     <main>
       <h1>Privacy Policy – Keep or Delete</h1>
-      <p><strong>Last updated:</strong> February 19, 2026</p>
+      <p><strong>Last updated:</strong> December 5, 2026</p>
 
       <div class="card">
+        <h2 style="margin-top: 0">App &amp; developer identification</h2>
+        <ul>
+          <li>
+            <strong>App (series name):</strong> Keep or Delete
+          </li>
+          <li>
+            <strong>Google Play listing titles:</strong>
+            <ul>
+              <li>Keep or Delete: Photo Cleaner (English, United States)</li>
+              <li>Keep or Delete: Limpar Fotos (Portuguese, Brazil)</li>
+              <li>Photo Cleaner: Swipe to Delete (English, United States — submitted listing)</li>
+              <li>Limpar Galeria: Deslize Fotos (Portuguese, Brazil — submitted listing)</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Android package name:</strong>
+            <code>rteixeira.apps.keep_or_delete</code>
+          </li>
+          <li><strong>Developer:</strong> RTeixeira Apps</li>
+          <li>
+            <strong>Contact:</strong>
+            <a href="mailto:renan.replay@gmail.com">renan.replay@gmail.com</a>
+          </li>
+        </ul>
         <p>
-          This Privacy Policy describes how the
-          <strong>Keep or Delete</strong> mobile application ("App") handles
-          information when you use our service. The App is designed to help you
-          review and organize
-          <strong>photos and videos stored on your device</strong> by allowing
-          you to keep or delete them using simple swipe gestures.
-        </p>
-        <p>
-          <strong>Summary:</strong> Keep or Delete
-          <strong>does not collect or transmit</strong> your photos, videos, or
-          personal data to external servers. All processing happens locally on
-          your device.
+          This Privacy Policy applies to the Keep or Delete Android application
+          published by <strong>RTeixeira Apps</strong> under the package name
+          above, including all store titles listed here.
         </p>
       </div>
 
-      <h2>1. Personal Data Collection</h2>
-      <p>
-        Keep or Delete <strong>does not collect personal data</strong> such as
-        name, email address, phone number, location data, or advertising
-        identifiers.
-      </p>
+      <div class="card">
+        <p>
+          Keep or Delete helps you review photos and videos stored
+          <strong>on your device</strong> and choose what to keep or delete using
+          swipe gestures.
+        </p>
+        <p>
+          <strong>Summary:</strong> Your photos and videos are
+          <strong>processed only on your device</strong> and are
+          <strong>not uploaded</strong> to our servers. The App does
+          <strong>collect and share certain data</strong> with third-party
+          services for advertising, analytics, crash reporting, and in-app
+          purchases, as described below. We do not operate our own backend that
+          stores your media library.
+        </p>
+      </div>
 
-      <h2>2. Access to Media Files</h2>
+      <h2>1. Information we process on your device</h2>
       <p>
-        In order to function properly, the App may request permission from your
-        Android device to:
+        To provide its core features, the App may request permission to access
+        photos and videos on your device and to delete items you confirm. The App
+        uses that access to:
       </p>
       <ul>
-        <li>Access photos and videos stored on your device.</li>
-        <li>Delete media files selected by you after confirmation.</li>
+        <li>Organize media by month and show previews.</li>
+        <li>Record your keep/delete choices until you confirm.</li>
+        <li>Delete selected files only after your explicit confirmation.</li>
       </ul>
       <p>
-        The App only accesses the media files and basic metadata required for
-        its functionality (such as file date, type, or size when available).
+        Media files and their content stay on your device during use.
         <strong
-          >No photos or videos are uploaded or transmitted externally.</strong
+          >We do not upload your photos or videos to servers we control.</strong
+        >
+        Basic metadata (for example date, type, or size) may be read locally to
+        power the interface.
+      </p>
+
+      <h2>2. Information collected and shared with third parties</h2>
+      <p>
+        When you use the App, third-party SDKs integrated in the App may
+        automatically collect or receive information such as:
+      </p>
+      <ul>
+        <li>
+          <strong>Device or other identifiers</strong> (for example Android
+          advertising ID when available, app instance identifiers, installation
+          IDs used by analytics and crash tools).
+        </li>
+        <li>
+          <strong>App info and performance</strong> (for example app version,
+          device model, operating system version, crash logs, diagnostic events,
+          and interaction or usage events).
+        </li>
+        <li>
+          <strong>Approximate location</strong> (for example coarse location
+          inferred from IP address by advertising partners for ad delivery and
+          measurement, not GPS precision from this App).
+        </li>
+        <li>
+          <strong>Purchase-related signals</strong> when you buy or restore the
+          “remove ads” in-app product (handled by Google Play Billing; we do
+          not receive your payment card details).
+        </li>
+      </ul>
+      <p>
+        We do not collect your name, email, or phone number through the App
+        unless you contact us directly.
+      </p>
+
+      <h2>3. How we use information</h2>
+      <ul>
+        <li>Operate and improve swipe-based photo and video review.</li>
+        <li>Show ads (unless you purchased ad removal) and measure ad performance.</li>
+        <li>Understand usage patterns and improve stability (analytics).</li>
+        <li>Diagnose and fix crashes (crash reporting).</li>
+        <li>Record session and interaction analytics (Clarity).</li>
+        <li>Process in-app purchases and restore purchases (Google Play Billing).</li>
+        <li>Store preferences locally (tutorial, theme, review state, ad-removal status).</li>
+      </ul>
+
+      <h2>4. Third-party services</h2>
+      <p>
+        The App integrates the services below. Each provider processes data under
+        its own privacy policy. We link the current policies as of the “Last
+        updated” date above.
+      </p>
+
+      <h3>Google AdMob (advertising)</h3>
+      <p>
+        Shows banner and interstitial ads. AdMob and its partners may use the
+        advertising ID, device information, and approximate location (including
+        IP-based) to serve and measure ads.
+      </p>
+      <p>
+        Privacy:
+        <a href="https://policies.google.com/privacy" rel="noopener noreferrer"
+          >Google Privacy Policy</a
+        >;
+        <a
+          href="https://policies.google.com/technologies/partner-sites"
+          rel="noopener noreferrer"
+          >How Google uses data from partner sites or apps</a
+        >.
+      </p>
+
+      <h3>Firebase Analytics (Google)</h3>
+      <p>
+        Collects usage and event data to understand how the App is used and to
+        improve features.
+      </p>
+      <p>
+        Privacy:
+        <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer"
+          >Firebase Privacy and Security</a
+        >;
+        <a href="https://policies.google.com/privacy" rel="noopener noreferrer"
+          >Google Privacy Policy</a
+        >.
+      </p>
+
+      <h3>Firebase Crashlytics (Google)</h3>
+      <p>
+        Collects crash reports and diagnostic data (stack traces, device and app
+        state at the time of a crash) to fix stability issues.
+      </p>
+      <p>
+        Privacy:
+        <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer"
+          >Firebase Privacy and Security</a
+        >.
+      </p>
+
+      <h3>Microsoft Clarity</h3>
+      <p>
+        Collects session and interaction analytics (for example screens viewed and
+        taps) to understand how users navigate the App. Clarity is configured in
+        the App with project ID <code>wpkya9kbdh</code>.
+      </p>
+      <p>
+        Privacy:
+        <a
+          href="https://privacy.microsoft.com/en-us/privacystatement"
+          rel="noopener noreferrer"
+          >Microsoft Privacy Statement</a
+        >;
+        <a href="https://clarity.microsoft.com/terms" rel="noopener noreferrer"
+          >Clarity Terms</a
+        >.
+      </p>
+
+      <h3>Google Play Billing</h3>
+      <p>
+        Processes the in-app product <code>remove_ads</code> (“Remove ads”). Google
+        handles payment and provides purchase tokens so the App can unlock ad-free
+        mode and restore purchases on the same account.
+      </p>
+      <p>
+        Privacy:
+        <a href="https://policies.google.com/privacy" rel="noopener noreferrer"
+          >Google Privacy Policy</a
+        >.
+      </p>
+
+      <p>
+        Other libraries (for example permission handling, media access, local
+        storage, or in-app review prompts) run primarily on your device and do
+        not replace the data practices of the services above where those SDKs
+        are also present.
+      </p>
+
+      <h2>5. Advertising choices</h2>
+      <p>You can limit personalized advertising on Android:</p>
+      <ul>
+        <li>
+          Open <strong>Settings → Google → Ads</strong> (wording may vary by device)
+          and enable <strong>Opt out of Ads Personalization</strong>, and/or
+          <strong>Reset advertising ID</strong>.
+        </li>
+        <li>
+          You may also purchase the <strong>remove_ads</strong> in-app product in
+          the App to stop showing ads.
+        </li>
+      </ul>
+      <p>
+        Even with personalization off, non-personalized ads may still appear, and
+        analytics or crash reporting may continue as described unless you stop
+        using the App or adjust settings where the provider allows.
+      </p>
+
+      <h2>6. Local storage on your device</h2>
+      <p>The App stores information locally, such as:</p>
+      <ul>
+        <li>Tutorial and permission prompts state.</li>
+        <li>Temporary keep/delete decisions and review progress.</li>
+        <li>Theme preference (light or dark).</li>
+        <li>Whether ads were removed via purchase.</li>
+        <li>Counters used for ads frequency and optional rating prompts.</li>
+      </ul>
+      <p>
+        You can remove this data by uninstalling the App or clearing its storage in
+        Android system settings.
+      </p>
+
+      <h2>7. Data retention</h2>
+      <p>
+        Data processed only on your device remains until you uninstall the App or
+        clear its data. Data collected by Google, Microsoft, and other integrated
+        providers is retained according to each provider’s policies and your account
+        settings with that provider. We do not maintain a separate server copy of
+        your media or of analytics logs beyond what those providers process on our
+        behalf through the SDKs.
+      </p>
+
+      <h2>8. Data sharing</h2>
+      <p>
+        We do not sell your photos or videos. Information collected through the
+        third-party services listed in Section 4 is shared with those providers
+        and their subprocessors as necessary to provide ads, analytics, crash
+        reporting, billing, and related functions. We do not share your media
+        library with advertisers.
+      </p>
+
+      <h2>9. Android deletion confirmation</h2>
+      <p>
+        On newer Android versions, the system may require extra confirmation
+        before deleting media. Keep or Delete only deletes files after your
+        explicit confirmation and respects these protections.
+      </p>
+
+      <h2>10. Security</h2>
+      <p>
+        Media review is designed to run locally on your device. No method of
+        electronic storage or transmission is completely secure. Keep your device
+        updated and maintain backups of important photos and videos.
+      </p>
+
+      <h2>11. Children’s privacy</h2>
+      <p>
+        Keep or Delete is not directed to children under 13 (or the minimum age
+        required in your country). We do not knowingly collect personal
+        information from children. If you believe a child has provided personal
+        information through the App, contact us and we will work with you to
+        address it, including assisting with requests to relevant providers where
+        applicable.
+      </p>
+
+      <h2>12. Changes to this Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. We will post the
+        revised version on this page and change the “Last updated” date.
+      </p>
+
+      <h2>13. Contact us</h2>
+      <p>
+        Questions about this Privacy Policy or the Keep or Delete app:
+      </p>
+      <ul>
+        <li>
+          <strong>Developer:</strong> RTeixeira Apps
+        </li>
+        <li>
+          <strong>Email:</strong>
+          <a href="mailto:renan.replay@gmail.com">renan.replay@gmail.com</a>
+        </li>
+        <li>
+          <strong>App package:</strong>
+          <code>rteixeira.apps.keep_or_delete</code>
+        </li>
+      </ul>
+
+      <hr class="lang-divider" />
+
+      <h1 id="pt">Política de Privacidade – Keep or Delete</h1>
+      <p><strong>Última atualização:</strong> 5 de dezembro de 2026</p>
+
+      <div class="card">
+        <h2 style="margin-top: 0">Identificação do app e do desenvolvedor</h2>
+        <ul>
+          <li><strong>App (nome da série):</strong> Keep or Delete</li>
+          <li>
+            <strong>Títulos na Google Play:</strong>
+            <ul>
+              <li>Keep or Delete: Photo Cleaner (inglês, Estados Unidos)</li>
+              <li>Keep or Delete: Limpar Fotos (português, Brasil)</li>
+              <li>Photo Cleaner: Swipe to Delete (inglês, EUA — listing enviado)</li>
+              <li>Limpar Galeria: Deslize Fotos (português, Brasil — listing enviado)</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Nome do pacote Android:</strong>
+            <code>rteixeira.apps.keep_or_delete</code>
+          </li>
+          <li><strong>Desenvolvedor:</strong> RTeixeira Apps</li>
+          <li>
+            <strong>Contato:</strong>
+            <a href="mailto:renan.replay@gmail.com">renan.replay@gmail.com</a>
+          </li>
+        </ul>
+        <p>
+          Esta Política de Privacidade aplica-se ao aplicativo Android Keep or
+          Delete publicado por <strong>RTeixeira Apps</strong> com o pacote acima,
+          incluindo todos os títulos de loja listados.
+        </p>
+      </div>
+
+      <div class="card">
+        <p>
+          O Keep or Delete ajuda você a revisar fotos e vídeos armazenados
+          <strong>no seu dispositivo</strong> e decidir o que manter ou apagar com
+          gestos de deslizar.
+        </p>
+        <p>
+          <strong>Resumo:</strong> Suas fotos e vídeos são
+          <strong>processados apenas no dispositivo</strong> e
+          <strong>não são enviados</strong> para nossos servidores. O app
+          <strong>coleta e compartilha determinados dados</strong> com serviços de
+          terceiros para publicidade, análise, relatórios de falhas e compras no
+          app, conforme descrito abaixo. Não operamos um backend próprio que
+          armazene sua galeria.
+        </p>
+      </div>
+
+      <h2>1. Informações processadas no dispositivo</h2>
+      <p>
+        Para funcionar, o app pode solicitar permissão para acessar fotos e vídeos
+        e apagar itens que você confirmar. O uso inclui organizar por mês, exibir
+        pré-visualizações, registrar escolhas manter/apagar e executar exclusões
+        somente após sua confirmação.
+        <strong
+          >Não enviamos suas fotos ou vídeos para servidores que controlamos.</strong
         >
       </p>
 
-      <h2>3. How We Use the Information</h2>
+      <h2>2. Informações coletadas e compartilhadas com terceiros</h2>
+      <p>SDKs integrados podem coletar ou receber, entre outros:</p>
       <ul>
-        <li>Organize your media by month.</li>
-        <li>Display previews of photos and videos.</li>
-        <li>Allow you to mark items to keep or delete.</li>
-        <li>Execute deletion only after your confirmation.</li>
+        <li>
+          <strong>Identificadores do dispositivo</strong> (por exemplo ID de
+          publicidade Android, identificadores de instalação/análise).
+        </li>
+        <li>
+          <strong>Informações e desempenho do app</strong> (versão, modelo,
+          sistema, falhas, eventos de uso).
+        </li>
+        <li>
+          <strong>Localização aproximada</strong> (por exemplo inferida do IP por
+          parceiros de anúncios; não usamos GPS preciso neste app).
+        </li>
+        <li>
+          <strong>Sinais de compra</strong> do produto no app
+          <code>remove_ads</code> (Google Play Billing; não recebemos dados do
+          cartão).
+        </li>
       </ul>
 
-      <h2>4. Local Storage</h2>
-      <p>
-        The App may store certain preferences locally on your device, such as:
-      </p>
+      <h2>3. Finalidades</h2>
       <ul>
-        <li>Whether you have completed the tutorial.</li>
-        <li>Your temporary keep/delete decisions until confirmation.</li>
-        <li>Theme preference (light or dark mode).</li>
+        <li>Operar a revisão de mídia por gestos.</li>
+        <li>Exibir anúncios (se não removeu anúncios) e medir desempenho.</li>
+        <li>Análise de uso e estabilidade (Firebase Analytics, Crashlytics).</li>
+        <li>Análise de sessão e interação (Microsoft Clarity).</li>
+        <li>Compras e restauração (Google Play Billing).</li>
+        <li>Preferências locais (tutorial, tema, progresso, status sem anúncios).</li>
       </ul>
+
+      <h2>4. Serviços de terceiros</h2>
       <p>
-        This information remains stored only on your device and can be removed
-        by uninstalling the App or clearing its data in Android system settings.
+        <strong>Google AdMob:</strong>
+        <a href="https://policies.google.com/privacy" rel="noopener noreferrer"
+          >Política de Privacidade Google</a
+        >,
+        <a
+          href="https://policies.google.com/technologies/partner-sites"
+          rel="noopener noreferrer"
+          >uso de dados em apps parceiros</a
+        >.
+      </p>
+      <p>
+        <strong>Firebase Analytics e Crashlytics:</strong>
+        <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer"
+          >Privacidade Firebase</a
+        >.
+      </p>
+      <p>
+        <strong>Microsoft Clarity</strong> (ID do projeto
+        <code>wpkya9kbdh</code>):
+        <a
+          href="https://privacy.microsoft.com/pt-br/privacystatement"
+          rel="noopener noreferrer"
+          >Declaração de Privacidade Microsoft</a
+        >.
+      </p>
+      <p>
+        <strong>Google Play Billing</strong> (produto <code>remove_ads</code>):
+        <a href="https://policies.google.com/privacy" rel="noopener noreferrer"
+          >Política Google</a
+        >.
       </p>
 
-      <h2>5. Data Sharing</h2>
+      <h2>5. Escolhas de publicidade</h2>
       <p>
-        Keep or Delete <strong>does not share</strong> your photos, videos, or
-        personal data with third parties. The App does not use external servers
-        to collect user data.
+        Em <strong>Configurações → Google → Anúncios</strong>, você pode
+        <strong>desativar a personalização de anúncios</strong> e/ou
+        <strong>redefinir o ID de publicidade</strong>. Também é possível comprar
+        <code>remove_ads</code> no app para remover anúncios.
       </p>
 
-      <h2>6. Third-Party Libraries</h2>
+      <h2>6. Armazenamento local, retenção e compartilhamento</h2>
       <p>
-        The App may use third-party libraries to manage permissions, access
-        media files, or display video previews. These libraries operate locally
-        on your device. The App does not integrate analytics or tracking
-        services by default.
+        Dados só no dispositivo permanecem até desinstalar ou limpar dados do app.
+        Dados tratados por Google e Microsoft seguem as políticas de cada
+        provedor. Não vendemos suas fotos ou vídeos; não compartilhamos sua galeria
+        com anunciantes.
       </p>
 
-      <h2>7. Android Deletion Confirmation</h2>
+      <h2>7. Confirmação de exclusão no Android, segurança</h2>
       <p>
-        In newer Android versions, the system may require additional
-        confirmation before deleting media files. This is a security feature
-        enforced by Android. Keep or Delete respects these system protections
-        and will only delete files after your explicit confirmation.
+        O sistema pode exigir confirmação extra para apagar mídia; respeitamos
+        essas proteções. Mantenha o dispositivo atualizado e faça backup do que for
+        importante.
       </p>
 
-      <h2>8. Security</h2>
+      <h2>8. Privacidade de crianças</h2>
       <p>
-        The App is designed to process all data locally and minimize exposure.
-        However, no method of electronic storage is 100% secure. We recommend
-        keeping your Android device updated and backing up your data regularly.
+        O app não é direcionado a menores de 13 anos (ou à idade mínima local). Não
+        coletamos intencionalmente dados pessoais de crianças. Entre em contato se
+        acreditar que isso ocorreu.
       </p>
 
-      <h2>9. Children's Privacy</h2>
+      <h2>9. Alterações e contato</h2>
       <p>
-        Keep or Delete is not directed to children and does not knowingly
-        collect personal data from minors.
+        Publicamos atualizações nesta página. Dúvidas:
+        <strong>RTeixeira Apps</strong> —
+        <a href="mailto:renan.replay@gmail.com">renan.replay@gmail.com</a>
+        (pacote <code>rteixeira.apps.keep_or_delete</code>).
       </p>
 
-      <h2>10. Changes to This Privacy Policy</h2>
-      <p>
-        We may update this Privacy Policy from time to time. Any changes will be
-        reflected by updating the "Last updated" date at the top of this page.
-      </p>
-
-      <h2>11. Contact Us</h2>
-      <p>
-        If you have any questions about this Privacy Policy, please contact us:
-      </p>
-      <ul>
-        <li>Email: <em>renan.replay@gmail.com</em></li>
-        <li>Developer/Company: <em>RTeixeiraApps</em></li>
-      </ul>
+      <footer>
+        <p>
+          English policy above ·
+          <a href="#pt">Versão em português (Brasil)</a>
+        </p>
+      </footer>
     </main>
   </body>
 </html>
